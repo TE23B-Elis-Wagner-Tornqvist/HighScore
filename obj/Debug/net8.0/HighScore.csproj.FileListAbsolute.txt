@@ -1,0 +1,14 @@
+C:\Programmering2\HighScore\bin\Debug\net8.0\HighScore.exe
+C:\Programmering2\HighScore\bin\Debug\net8.0\HighScore.deps.json
+C:\Programmering2\HighScore\bin\Debug\net8.0\HighScore.runtimeconfig.json
+C:\Programmering2\HighScore\bin\Debug\net8.0\HighScore.dll
+C:\Programmering2\HighScore\bin\Debug\net8.0\HighScore.pdb
+C:\Programmering2\HighScore\obj\Debug\net8.0\HighScore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programmering2\HighScore\obj\Debug\net8.0\HighScore.AssemblyInfoInputs.cache
+C:\Programmering2\HighScore\obj\Debug\net8.0\HighScore.AssemblyInfo.cs
+C:\Programmering2\HighScore\obj\Debug\net8.0\HighScore.csproj.CoreCompileInputs.cache
+C:\Programmering2\HighScore\obj\Debug\net8.0\HighScore.dll
+C:\Programmering2\HighScore\obj\Debug\net8.0\refint\HighScore.dll
+C:\Programmering2\HighScore\obj\Debug\net8.0\HighScore.pdb
+C:\Programmering2\HighScore\obj\Debug\net8.0\HighScore.genruntimeconfig.cache
+C:\Programmering2\HighScore\obj\Debug\net8.0\ref\HighScore.dll
